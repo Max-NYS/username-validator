@@ -8,4 +8,4 @@ A simple Python function that checks whether a username meets four rules:
 - Contains at least two digits
 
 ## Usage
-python validator.py
+python validator.ipynb
